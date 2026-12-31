@@ -336,4 +336,4 @@ A: 日志查看：
 
 ---
 
-> 📅 最后更新：<!-- UPDATE_TIME_START -->2026-12-30<!-- UPDATE_TIME_END --> | ⚔️ 适用版本：Clash Verge <!-- VERSION_START -->v2.6.0<!-- VERSION_END -->
+> 📅 最后更新：<!-- UPDATE_TIME_START -->2026-12-31<!-- UPDATE_TIME_END --> | ⚔️ 适用版本：Clash Verge <!-- VERSION_START -->v2.6.0<!-- VERSION_END -->
